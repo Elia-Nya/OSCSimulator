@@ -1,0 +1,39 @@
+{
+  "osc": {
+    "ip": "127.0.0.1",
+    "port_out": 9000,
+    "port_in": 9001,
+    "update_interval": 50
+  },
+  "forward_rules": [],
+  "presets": {
+    "jump": {
+      "address": "/input/Jump",
+      "value": 1,
+      "type": "int",
+      "duration": 100
+    },
+    "run": {
+      "address": "/input/Run",
+      "value": 1,
+      "type": "int",
+      "duration": 100
+    },
+    "voice_on": {
+      "address": "/input/Voice",
+      "value": 1,
+      "type": "int",
+      "duration": 100
+    },
+    "voice_off": {
+      "address": "/input/Voice",
+      "value": 0,
+      "type": "int",
+      "duration": 100
+    }
+  },
+  "chatbox": {
+    "bypass_keyboard": true,
+    "play_notification": true
+  }
+}
