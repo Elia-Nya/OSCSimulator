@@ -1,8 +1,8 @@
 # VRChatOSC-Relay
 
-![GitHub release (latest by date)](https://img.shields.io/github/v/release/Elia-Nya/OSCSimulator)
-![GitHub Actions Workflow Status](https://img.shields.io/github/actions/workflow/status/Elia-Nya/OSCSimulator/release.yml)
-![GitHub license](https://img.shields.io/github/license/Elia-Nya/OSCSimulator)
+![GitHub release (latest by date)](https://img.shields.io/github/v/release/Elia-Nya/VRChatOSC-Relay)
+![GitHub Actions Workflow Status](https://img.shields.io/github/actions/workflow/status/Elia-Nya/VRChatOSC-Relay/release.yml)
+![GitHub license](https://img.shields.io/github/license/Elia-Nya/VRChatOSC-Relay)
 
 一个用于VRChat的OSC参数监听和转发工具。
 
