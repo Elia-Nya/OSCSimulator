@@ -41,7 +41,7 @@ class MainWindow(QMainWindow):
         self.rule_engine = ForwardRuleEngine(self.osc_manager)
     
     def init_ui(self):
-        self.setWindowTitle("OSC模拟控制器")
+        self.setWindowTitle("VRChatOSC-Relay")
         self.setMinimumSize(1000, 600)
         
         central_widget = QWidget()

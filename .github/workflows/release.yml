@@ -29,13 +29,13 @@ jobs:
         
     - name: Build executable
       run: |
-        pyinstaller --onefile --windowed --name "OSC模拟器" --icon=NONE main.py
+        pyinstaller --onefile --windowed --name "VRChatOSC-Relay" --icon=NONE main.py
         
     - name: Upload to Release
       uses: softprops/action-gh-release@v2
       with:
         files: |
-          dist/OSC模拟器.exe
+          dist/VRChatOSC-Relay.exe
         generate_release_notes: true
       env:
         GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

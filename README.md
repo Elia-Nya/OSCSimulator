@@ -1,4 +1,4 @@
-# OSC模拟控制器
+# VRChatOSC-Relay
 
 一个用于VRChat的OSC参数监听和转发工具。
 
@@ -57,7 +57,7 @@ python main.py
 ## 打包
 
 ```bash
-pyinstaller --onefile --windowed --name "OSC模拟器" --icon=NONE main.py
+pyinstaller --onefile --windowed --name "VRChatOSC-Relay" --icon=NONE main.py
 ```
 
 ## 许可证
